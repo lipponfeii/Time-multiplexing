@@ -1,77 +1,49 @@
+Time-Multiplexing
+Time-Multiplexing
+Keyword
 
-# Time-Multiplexing (TDM)
+Time-Multiplexing (การมัลติเพล็กซ์แบบแบ่งเวลา)
 
-## 1. Introduction
+นิยามตาม CISSP Glossary (ISC2)
+Time multiplexing allows the operating system to provide well-defined and structured access to processes that need to use resources according to a controlled and tightly managed schedule.
 
-Time-Multiplexing is a communication technique that allows multiple signals or data sources to share a single communication channel by dividing the transmission time into separate time slots.
+คำแปลภาษาไทย:
 
-Each source is assigned a specific time slot to transmit its data. This allows multiple users to share the same communication medium efficiently.
+Time-Multiplexing คือ เทคนิคที่ช่วยให้ระบบปฏิบัติการสามารถจัดสรรการเข้าถึงทรัพยากรให้กับกระบวนการต่าง ๆ (Processes) ได้อย่างเป็นระบบและมีรูปแบบที่ชัดเจน โดยกำหนดตารางเวลาในการใช้งานทรัพยากรอย่างมีการควบคุมและจัดการอย่างเหมาะสม
 
-## 2. How Does Time-Multiplexing Work?
+แหล่งที่มา: ISC2 CISSP Student Glossary
 
-Time-Multiplexing works through the following steps:
+นิยามจากแหล่งอื่น (International Telecommunication Union: ITU)
 
-- Multiple data sources generate information.
-- The system divides time into small intervals called time slots.
-- Each data source is assigned a specific time slot.
-- Data is transmitted through a shared communication channel.
-- The receiver separates the received data and delivers it to the correct destination.
+Time Division Multiplexing (TDM) เป็นเทคนิคที่ทำให้สัญญาณดิจิทัลหลายสัญญาณสามารถส่งผ่านช่องทางการสื่อสารเดียวกันได้ โดยการสลับส่งข้อมูลของแต่ละสัญญาณตามช่วงเวลาที่กำหนด
 
-## 3. Types of Time-Multiplexing
+กล่าวคือ แต่ละแหล่งข้อมูลจะได้รับช่วงเวลา (Time Slot) สำหรับส่งข้อมูลของตนเอง ทำให้สามารถใช้ช่องทางการสื่อสารร่วมกันได้
 
-### 3.1 Synchronous TDM
+แหล่งที่มา: ITU - Time Division Multiplexing
 
-Synchronous Time Division Multiplexing assigns a fixed time slot to each data source in every transmission frame.
+คำแปลด้วย GenAI
+เครื่องมือที่ 1: ChatGPT
 
-Even if a source has no data to transmit, its time slot may remain unused.
+Time-Multiplexing คือ เทคนิคการแบ่งช่วงเวลาเพื่อจัดสรรการใช้ทรัพยากรให้กับกระบวนการต่าง ๆ โดยระบบจะกำหนดลำดับและช่วงเวลาในการเข้าถึงทรัพยากรอย่างชัดเจน เพื่อให้หลายกระบวนการสามารถใช้ทรัพยากรร่วมกันได้อย่างมีประสิทธิภาพ
 
-### 3.2 Statistical TDM
+เครื่องมือที่ 2: Gemini
 
-Statistical Time Division Multiplexing dynamically assigns time slots to data sources that have information to transmit.
+Time-Multiplexing คือ วิธีการจัดการทรัพยากรโดยแบ่งเวลาออกเป็นช่วงย่อย ๆ และจัดสรรเวลาให้แต่ละกระบวนการได้ใช้งานตามลำดับที่กำหนด ช่วยให้ระบบสามารถรองรับการทำงานหลายกระบวนการร่วมกันได้อย่างเป็นระเบียบ
 
-This method can improve channel utilization because time slots are allocated based on actual data availability.
+ตัวอย่างในโลกจริง
+ชีวิตประจำวัน
+การแบ่งเวลาใช้คอมพิวเตอร์ร่วมกัน โดยระบบปฏิบัติการจัดสรรเวลา CPU ให้แต่ละโปรแกรมทำงานสลับกัน
+การใช้เครื่องพิมพ์ร่วมกัน โดยจัดลำดับคิวการพิมพ์ให้ผู้ใช้งานแต่ละคน
+ระบบคอมพิวเตอร์
+CPU Time Sharing: CPU แบ่งเวลาการประมวลผลให้กับแต่ละ Process ทำให้หลายโปรแกรมสามารถทำงานสลับกันได้
+Multitasking Operating System: ระบบปฏิบัติการจัดสรรเวลาให้แต่ละโปรแกรมเข้าถึง CPU ตามลำดับที่กำหนด
+ระบบสื่อสาร
+ระบบโทรศัพท์ดิจิทัลใช้เทคนิค Time Division Multiplexing (TDM) เพื่อให้สัญญาณจากหลายช่องทางสามารถส่งผ่านสายสื่อสารเดียวกันได้ โดยแบ่งช่วงเวลาในการส่งข้อมูล
+สรุป
 
-## 4. Real-World Applications
+Time-Multiplexing เป็นเทคนิคที่ใช้การแบ่งเวลาเพื่อจัดสรรทรัพยากรให้กับกระบวนการหรือสัญญาณหลายชุด สามารถช่วยให้ทรัพยากรถูกใช้งานร่วมกันอย่างเป็นระบบ ลดความจำเป็นในการแยกทรัพยากรให้แต่ละกระบวนการ และเพิ่มประสิทธิภาพในการทำงานของระบบ
 
-Time-Multiplexing is used in many technologies:
-
-- Telecommunications systems
-- Digital data transmission
-- Computer networks
-- Digital audio and video systems
-- LED display scanning systems
-
-## 5. Advantages
-
-- Efficient use of communication channels.
-- Multiple data sources can share one channel.
-- Reduces the need for separate communication channels.
-- Suitable for digital communication systems.
-
-## 6. Disadvantages
-
-- Requires accurate time synchronization.
-- Delays may occur while waiting for an assigned time slot.
-- System design can become more complex.
-- A synchronization problem may affect data transmission.
-
-## 7. Real-World Example: LED Display
-
-A multi-digit LED display can use Time-Multiplexing to control several digits.
-
-Instead of activating all digits continuously, the controller activates one digit at a time in rapid succession.
-
-When switching happens fast enough, human eyes perceive all digits as being illuminated simultaneously.
-
-## 8. Conclusion
-
-Time-Multiplexing is an important technique in modern communication and electronic systems.
-
-By dividing transmission time into separate slots, multiple data sources can share a single communication channel efficiently.
-
-It helps reduce hardware requirements and improve the utilization of communication resources.
-
-## 9. References
-
-- [Wikipedia: Time-Division Multiplexing](https://en.wikipedia.org/wiki/Time-division_multiplexing)
-- [GeeksforGeeks: Time Division Multiplexing](https://www.geeksforgeeks.org/computer-networks/time-division-multiplexing/)
+References
+ISC2 - CISSP Student Glossary
+ITU - Time Division Multiplexing
+Cisco - TDM
